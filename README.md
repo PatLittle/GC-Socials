@@ -110,7 +110,7 @@ sankey-beta
   Bilingual + Bilingue,Facebook,37
   Bilingual + Bilingue,Flickr,11
   Bilingual + Bilingue,Instagram,28
-  Bilingual + Bilingue,LinkedIn,121
+  Bilingual + Bilingue,LinkedIn,122
   Bilingual + Bilingue,X,20
   Bilingual + Bilingue,YouTube,30
   English,Facebook,351
@@ -121,7 +121,7 @@ sankey-beta
   English,YouTube,61
   Francais,Facebook,348
   Francais,Flickr,2
-  Francais,Instagram,60
+  Francais,Instagram,61
   Francais,LinkedIn,11
   Francais,X,322
   Francais,YouTube,60
@@ -132,7 +132,10 @@ sankey-beta
 
 ### Accounts Added
 
-_No accounts in the last 14 days._
+| Account                                                                   | Platform   | Department                | Language   | URL                                               | Date Added   |
+|:--------------------------------------------------------------------------|:-----------|:--------------------------|:-----------|:--------------------------------------------------|:-------------|
+| Consulate General of Canada in Miami | Consulat général du Canada à Miami | LinkedIn   | Global Affairs Canada     | Bilingual  | https://www.linkedin.com/showcase/canmiami/about/ | 2026-12-10   |
+| canada.miami.fr                                                           | Instagram  | Affaires mondiales Canada | Français   | https://www.instagram.com/canada.miami.fr/        | 2026-12-10   |
 
 ### Accounts Deleted
 
@@ -145,8 +148,8 @@ _No accounts in the last 14 days._
 pie showData title Platform Distribution
     "Facebook": 736
     "X": 663
-    "Instagram": 153
-    "LinkedIn": 143
+    "Instagram": 154
+    "LinkedIn": 144
     "YouTube": 142
     "Flickr": 16
     "Youtube": 10
@@ -160,8 +163,8 @@ pie showData title Platform Distribution
 ```mermaid
 pie showData title Language Distribution
     "English": 816
-    "Français": 803
-    "Bilingual": 233
+    "Français": 804
+    "Bilingual": 234
     "Bilingue": 14
     "bilingual": 1
 ```
@@ -196,7 +199,7 @@ pie showData title Department Count (English Only - Top 20)
 
 ```mermaid
 pie showData title Department Count (Français Only - Top 20)
-    "Affaires mondiales Canada": 259
+    "Affaires mondiales Canada": 260
     "Parcs Canada": 112
     "Gendarmerie royale du Canada": 72
     "Défense nationale et les Forces armées canadiennes": 26
@@ -223,7 +226,7 @@ pie showData title Department Count (Français Only - Top 20)
 ```mermaid
 pie showData title Department Count (Bilingual Only - Top 20)
     "National Defence and the Canadian Armed Forces": 58
-    "Global Affairs Canada": 30
+    "Global Affairs Canada": 31
     "Royal Canadian Mounted Police": 12
     "Public Services and Procurement Canada": 6
     "Employment and Social Development Canada": 6
