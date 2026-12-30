@@ -10,13 +10,13 @@ sankey-beta
   English,Flickr,3
   English,Instagram,66
   English,LinkedIn,12
-  English,X,323
+  English,X,322
   English,YouTube,61
   Francais,Facebook,348
   Francais,Flickr,2
   Francais,Instagram,61
   Francais,LinkedIn,11
-  Francais,X,322
+  Francais,X,321
   Francais,YouTube,60
   bilingual,YouTube,1
 ```
