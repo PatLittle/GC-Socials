@@ -117,13 +117,13 @@ sankey-beta
   English,Flickr,3
   English,Instagram,66
   English,LinkedIn,12
-  English,X,323
+  English,X,322
   English,YouTube,61
   Francais,Facebook,348
   Francais,Flickr,2
   Francais,Instagram,61
   Francais,LinkedIn,11
-  Francais,X,322
+  Francais,X,321
   Francais,YouTube,60
   bilingual,YouTube,1
 ```
@@ -144,7 +144,7 @@ _No accounts in the last 14 days._
 ```mermaid
 pie showData title Platform Distribution
     "Facebook": 736
-    "X": 663
+    "X": 661
     "Instagram": 154
     "LinkedIn": 144
     "YouTube": 142
@@ -159,8 +159,8 @@ pie showData title Platform Distribution
 
 ```mermaid
 pie showData title Language Distribution
-    "English": 816
-    "Français": 804
+    "English": 815
+    "Français": 803
     "Bilingual": 234
     "Bilingue": 14
     "bilingual": 1
@@ -176,9 +176,9 @@ pie showData title Department Count (English Only - Top 20)
     "National Defence and the Canadian Armed Forces": 36
     "Public Services and Procurement Canada": 16
     "Innovation, Science and Economic Development Canada": 13
-    "Employment and Social Development Canada": 12
     "Privy Council Office": 11
     "Canadian Heritage": 11
+    "Employment and Social Development Canada": 11
     "Fisheries and Oceans Canada": 9
     "Canada Border Services Agency": 8
     "Natural Resources Canada": 8
@@ -202,7 +202,7 @@ pie showData title Department Count (Français Only - Top 20)
     "Défense nationale et les Forces armées canadiennes": 26
     "Services publics et Approvisionnement Canada": 16
     "Innovation, Sciences et Développement économique Canada": 15
-    "Emploi et Développement social Canada": 13
+    "Emploi et Développement social Canada": 12
     "Bureau du Conseil privé": 11
     "Pêches et Océans Canada": 11
     "Ressources naturelles Canada": 9
