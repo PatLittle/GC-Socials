@@ -6,7 +6,7 @@ sankey-beta
   Bilingual + Bilingue,LinkedIn,122
   Bilingual + Bilingue,X,20
   Bilingual + Bilingue,YouTube,30
-  English,Facebook,351
+  English,Facebook,352
   English,Flickr,3
   English,Instagram,66
   English,LinkedIn,12
@@ -18,5 +18,6 @@ sankey-beta
   Francais,LinkedIn,11
   Francais,X,321
   Francais,YouTube,60
+  French,Facebook,1
   bilingual,YouTube,1
 ```
